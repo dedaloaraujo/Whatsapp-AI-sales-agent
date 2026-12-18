@@ -98,9 +98,9 @@ whatsapp-ai-sales-agent/
    ```bash
    cp .env.example .env
    ```
-   Edite o arquivo `.env` e preencha sua `GEMINI_API_KEY` e os parâmetros da empresa de demonstração.
+   Edite o arquivo `.env` e preencha sua `GEMINI_API_KEY` e os parâmetros da empresa.
 
-3. **Crie o banco de dados local com os registros fictícios (opcional):**
+3. **Crie o banco de dados local com os registros (opcional):**
    ```bash
    sqlite3 database/leads.db < database/schema.sql
    sqlite3 database/leads.db < database/seed.example.sql
