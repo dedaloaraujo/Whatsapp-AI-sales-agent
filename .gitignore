@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Segredos e variáveis de ambiente
+.env
+.env.local
+
+# Sessão autenticada do WhatsApp (NUNCA versionar)
+auth_info_baileys/
+
+# Banco de dados local e arquivos temporários do SQLite
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Logs e arquivos de sistema
+logs/
+*.log
+.DS_Store
+Thumbs.db
